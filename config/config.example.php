@@ -71,6 +71,15 @@ define('UPLOAD_DIR', __DIR__ . '/../uploads/blog/');
 define('UPLOAD_URL', '/uploads/blog/');
 define('UPLOAD_MAX_BYTES', 3 * 1024 * 1024); // 3 MB
 
+// ---------------------------------------------------------------
+// Automatización de leads (opcional)
+// ---------------------------------------------------------------
+// URL de un webhook (n8n, Make, Zapier o un CRM) que recibe cada mensaje del
+// formulario como JSON. Vacío = desactivado.
+define('LEAD_WEBHOOK_URL', '');
+// Clave para firmar el envío (cabecera X-C2A-Signature, HMAC-SHA256). Opcional.
+define('LEAD_WEBHOOK_SECRET', '');
+
 // Analítica (opcional): ID de Google Analytics 4, ej. 'G-XXXXXXX'. Vacío = desactivado.
 define('GA4_ID', '');
 
